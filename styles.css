@@ -38,6 +38,8 @@ h1 em, .order-copy h2 em { color: var(--gold); font-weight: 400; }
 .button:hover { transform: translateY(-2px); }
 .button-gold { padding: 16px 21px; background: var(--gold); color: var(--ink); font-size: 14px; }
 .button-gold:hover { background: var(--gold-light); }
+.hero-palette-link { display: inline-block; margin: 12px 0 0 3px; color: var(--gold-light); font-size: 12px; font-weight: 750; letter-spacing: .02em; text-decoration: none; }
+.hero-palette-link:hover { color: white; text-decoration: underline; }
 .hero-note { display: flex; align-items: center; gap: 12px; margin-top: 35px; color: #d2c5b4; font-size: 12px; line-height: 1.6; }
 .hero-note strong { color: white; font-weight: 650; }
 .note-icon { width: 33px; height: 33px; display: grid; place-items: center; color: var(--gold); border: 1px solid rgba(229,185,87,.55); border-radius: 50%; font-size: 18px; }
@@ -45,6 +47,17 @@ h1 em, .order-copy h2 em { color: var(--gold); font-weight: 400; }
 .photo-frame { position: relative; z-index: 1; border: 1px solid rgba(229,185,87,.6); padding: 9px; background: #342315; box-shadow: 18px 18px 0 rgba(229,185,87,.10); }
 .photo-frame img { display: block; width: 100%; height: auto; }
 .hero-deco { position: absolute; right: 5%; bottom: 30px; color: rgba(255,255,255,.07); font-size: 10px; letter-spacing: .42em; writing-mode: vertical-rl; }
+.paleta-spotlight { padding-top: 72px; padding-bottom: 82px; background: linear-gradient(140deg, #fbf7ee, #f1e6d2); }
+.paleta-spotlight-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .95fr); align-items: center; gap: clamp(40px, 7vw, 100px); max-width: 1120px; margin: 0 auto; }
+.paleta-visual { width: min(100%, 540px); margin: 0; justify-self: center; position: relative; padding: 0 15px 17px 0; }
+.paleta-visual::before { content: ""; position: absolute; z-index: 0; inset: 20px 0 0 20px; border: 1px solid rgba(162, 129, 66, .45); background: rgba(229, 185, 87, .08); }
+.paleta-visual img { display: block; position: relative; z-index: 1; width: 100%; height: auto; border: 1px solid rgba(162, 129, 66, .45); background: #ece4d7; box-shadow: 18px 18px 0 rgba(229, 185, 87, .18); }
+.paleta-visual figcaption { position: relative; z-index: 1; margin-top: 16px; color: #8c6c33; font-size: 11px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+.paleta-copy { max-width: 520px; }
+.paleta-copy h2 { margin: 0 0 18px; font-family: var(--serif); font-size: clamp(40px, 5vw, 64px); line-height: 1.02; letter-spacing: -.04em; }
+.paleta-copy h2 em { color: #a76a2a; font-weight: 400; }
+.paleta-copy > p:not(.eyebrow) { color: #76695b; font-size: 15px; line-height: 1.7; }
+.paleta-copy .paleta-note { margin: 22px 0; padding: 15px 17px; border-left: 3px solid var(--gold); background: rgba(255, 255, 255, .58); color: var(--ink-soft); font-size: 13px; font-weight: 700; line-height: 1.6; }
 .section-wrap { padding-left: clamp(22px, 10vw, 145px); padding-right: clamp(22px, 10vw, 145px); }
 .menu { padding-top: 96px; padding-bottom: 100px; }
 .section-heading { text-align: center; margin: 0 auto 43px; max-width: 560px; }
@@ -126,6 +139,9 @@ h1 em, .order-copy h2 em { color: var(--gold); font-weight: 400; }
 @media (max-width: 850px) {
   .hero { min-height: auto; grid-template-columns: 1fr 1fr; gap: 34px; padding-top: 65px; padding-bottom: 75px; }
   h1 { font-size: clamp(44px, 7vw, 62px); }
+  .paleta-spotlight-inner { grid-template-columns: 1fr; gap: 34px; }
+  .paleta-visual { width: min(100%, 520px); }
+  .paleta-copy { max-width: 640px; }
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .product-grid > .product-card:last-child:nth-child(2n + 1) { grid-column: 1 / -1; width: min(100%, 260px); justify-self: center; }
   .order-inner { gap: 42px; }
@@ -139,8 +155,11 @@ h1 em, .order-copy h2 em { color: var(--gold); font-weight: 400; }
   .hero-copy { max-width: none; }
   h1 { font-size: clamp(47px, 13vw, 67px); }
   .hero-intro { font-size: 14px; }
+  .hero-palette-link { margin-left: 0; }
   .hero-visual { width: calc(100% - 12px); margin: 0 0 7px 12px; }
   .hero-deco { display: none; }
+  .paleta-spotlight { padding-top: 54px; padding-bottom: 62px; }
+  .paleta-copy h2 { font-size: 42px; }
   .menu { padding-top: 70px; padding-bottom: 70px; }
   .section-heading { margin-bottom: 28px; }
   .section-heading h2 { font-size: 37px; }

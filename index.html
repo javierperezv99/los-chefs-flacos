@@ -17,7 +17,7 @@
   <meta name="twitter:description" content="¡Sabor cubano hecho con amor! Comida cubana en Midland, Texas.">
   <meta name="twitter:image" content="https://javierperezv99.github.io/los-chefs-flacos/assets/cartel-referencia.jpg">
   <title>Los Chef’s Flacos | Comida cubana en Midland</title>
-  <link rel="stylesheet" href="styles.css?v=menu-scroll-2">
+  <link rel="stylesheet" href="styles.css?v=paleta-1">
 </head>
 <body>
   <div class="topline" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -36,12 +36,29 @@
         <h1>Comida cubana<br><em>hecha con amor.</em></h1>
         <p class="hero-intro">Sabores de casa, preparados para compartir. Escríbenos y cuéntanos qué se te antoja.</p>
         <a class="button button-gold" href="#pedidos">Ordenar por WhatsApp <span aria-hidden="true">→</span></a>
+        <a class="hero-palette-link" href="#foto-paleta">Mira la paleta destacada ↓</a>
         <div class="hero-note"><span class="note-icon" aria-hidden="true">◷</span><span>Las paletas de cerdo son por encargo;<br><strong>reserva con más de 24 horas.</strong></span></div>
       </div>
       <div class="hero-visual">
         <div class="photo-frame" id="foto-combo"><img src="assets/combos-por-encargo.jpg" alt="Promoción de combo cubano por encargo: arroz congrí, yuca con mojo, ensalada fresca y paleta de cerdo con cuerito crujiente como chicharrón" fetchpriority="high"></div>
       </div>
       <div class="hero-deco" aria-hidden="true">SABOR DE CASA</div>
+    </section>
+
+    <section class="paleta-spotlight section-wrap" id="paleta">
+      <div class="paleta-spotlight-inner">
+        <figure class="paleta-visual" id="foto-paleta">
+          <img src="assets/paleta-cerdo.jpg" alt="Paleta de cerdo asada en bandeja, con piel dorada y cuerito crujiente" loading="lazy">
+          <figcaption>Paleta de cerdo · Protagonista del combo</figcaption>
+        </figure>
+        <div class="paleta-copy">
+          <p class="eyebrow">Destacada para compartir</p>
+          <h2>Paleta de cerdo<br><em>la protagonista.</em></h2>
+          <p>Asada y dorada, con su cuerito crujiente, lista para compartir.</p>
+          <p class="paleta-note">El combo promocionado incluye paleta; no incluye pernil ni tamales, que se ofrecen por separado.</p>
+          <a class="button button-gold" href="#pedidos">Encargar por WhatsApp <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
     </section>
 
     <section class="menu section-wrap" id="menu">
@@ -52,7 +69,7 @@
       </div>
       <div class="menu-grid">
         <a class="menu-item" href="#producto-arroz-congri" aria-label="Ver la foto de arroz congrí"><span class="menu-number">01</span><div><h3>Arroz congrí</h3><p>Un imprescindible de la mesa cubana.</p></div><span class="menu-spark" aria-hidden="true">✦</span></a>
-        <a class="menu-item" href="#producto-pernil" aria-label="Ver la foto de pernil de cerdo asado"><span class="menu-number">02</span><div><h3>Pernil de cerdo asado</h3><p>Disponible por separado; no forma parte del combo promocionado.</p></div><span class="menu-spark" aria-hidden="true">✦</span></a>
+        <a class="menu-item" href="#foto-paleta" aria-label="Ver la foto grande de la paleta de cerdo"><span class="menu-number">02</span><div><h3>Paleta de cerdo</h3><p>La protagonista del combo por encargo.</p></div><span class="menu-spark" aria-hidden="true">✦</span></a>
         <a class="menu-item" href="#producto-tamales" aria-label="Ver la foto de tamales cubanos"><span class="menu-number">03</span><div><h3>Tamales cubanos</h3><p>Disponibles por separado; no forman parte del combo promocionado.</p></div><span class="menu-spark" aria-hidden="true">✦</span></a>
         <a class="menu-item" href="#producto-yuca" aria-label="Ver la foto de yuca con mojo"><span class="menu-number">04</span><div><h3>Yuca con mojo</h3><p>El acompañamiento de siempre.</p></div><span class="menu-spark" aria-hidden="true">✦</span></a>
         <a class="menu-item" href="#producto-ensalada" aria-label="Ver la foto de ensalada fresca"><span class="menu-number">05</span><div><h3>Ensalada fresca</h3><p>Un toque fresco para completar.</p></div><span class="menu-spark" aria-hidden="true">✦</span></a>
@@ -70,10 +87,6 @@
         <article class="product-card" id="producto-arroz-congri">
           <img src="assets/arroz-congri.jpg" alt="Bandeja de arroz congrí cubano" loading="lazy">
           <div class="product-copy"><h3>Arroz congrí</h3><p>Un clásico de la cocina cubana.</p></div>
-        </article>
-        <article class="product-card" id="producto-pernil">
-          <img src="assets/cerdo-asado-cartel.jpg" alt="Imagen ilustrativa de cerdo asado del cartel original" loading="lazy">
-          <div class="product-copy"><h3>Pernil de cerdo asado</h3><p>Imagen ilustrativa del cartel original. Disponible por separado; no forma parte del combo promocionado.</p></div>
         </article>
         <article class="product-card" id="producto-tamales">
           <img src="assets/tamales-cubanos.jpg" alt="Bandeja de tamales cubanos" loading="lazy">
@@ -132,7 +145,7 @@
             <li>Ensalada fresca</li>
             <li>Paleta de cerdo con cuerito crujiente como chicharrón</li>
           </ul>
-          <p class="combo-separate">Los tamales se ofrecen por separado; no están incluidos en este combo.</p>
+          <p class="combo-separate">El combo incluye paleta de cerdo; no incluye pernil ni tamales, que se ofrecen por separado.</p>
           <p class="combo-occasion">Ideal para la familia, reuniones y ocasiones especiales. Reserva con más de 24 horas de anticipación.</p>
           <a class="button button-gold" href="#pedidos">Encargar por WhatsApp <span aria-hidden="true">→</span></a>
         </div>
@@ -187,7 +200,7 @@
       const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (reduceMotion || !("IntersectionObserver" in window)) return;
 
-      const targets = document.querySelectorAll(".section-heading, .menu-item, .product-card, .combo-copy, .contact-card");
+      const targets = document.querySelectorAll(".section-heading, .menu-item, .product-card, .paleta-visual, .paleta-copy, .combo-copy, .contact-card");
       targets.forEach((element, index) => {
         element.classList.add("reveal");
         element.style.setProperty("--reveal-delay", `${(index % 4) * 65}ms`);
