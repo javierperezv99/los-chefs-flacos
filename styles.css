@@ -80,6 +80,8 @@ h1 em, .order-copy h2 em { color: var(--gold); font-weight: 400; }
 .desserts { padding-top: 85px; padding-bottom: 90px; background: var(--paper); }
 .dessert-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; max-width: 1120px; margin: 0 auto; }
 .dessert-grid .product-card { flex: 0 1 260px; min-width: 0; }
+.dessert-text-only { display: flex; align-items: center; justify-content: center; min-height: 72px; text-align: center; }
+.dessert-text-only .product-copy h3 { margin: 0; }
 .order-band { background: var(--green); color: white; padding: 79px clamp(22px, 10vw, 145px); position: relative; overflow: hidden; }
 .order-band::before, .order-band::after { content: "✦"; position: absolute; color: rgba(255,255,255,.06); font-size: 240px; line-height: 1; }
 .order-band::before { left: -75px; top: -80px; }
