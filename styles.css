@@ -84,6 +84,13 @@ h1 em, .order-copy h2 em { color: var(--gold); font-weight: 400; }
 .combo-list li { display: flex; gap: 11px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.5; }
 .combo-list li::before { content: "✓"; flex: 0 0 auto; color: #a73d2c; font-weight: 800; }
 .combo-copy .combo-separate { color: #6c4b17; font-weight: 750; margin-bottom: 12px; }
+.combo-sizes { margin: 22px 0; padding: 18px; border: 1px solid var(--line); background: #fffdf8; }
+.combo-sizes-title { margin: 0 0 12px !important; color: #6c4b17 !important; font-size: 11px !important; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.combo-sizes-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.combo-size { display: flex; align-items: baseline; gap: 8px; padding: 11px 14px; border-left: 3px solid var(--gold); background: #f4ecd9; }
+.combo-size strong { color: #6c4b17; font-family: var(--serif); font-size: 27px; line-height: 1; }
+.combo-size span { font-size: 12px; font-weight: 750; }
+.combo-sizes .combo-sizes-note { margin: 13px 0 0 !important; color: #76695b !important; font-size: 12px !important; line-height: 1.6; }
 .combo-copy .combo-occasion { font-size: 13px; margin-bottom: 21px; }
 .products { padding-top: 85px; padding-bottom: 90px; }
 .product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; max-width: 1120px; margin: 0 auto; }
